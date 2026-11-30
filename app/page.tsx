@@ -1,13 +1,47 @@
 import Link from 'next/link'
-import { ArrowDownRight, ArrowUpRight } from 'lucide-react'
-import { ContactBand, CVLink, ProjectRow } from '@/components/portfolio'
-import { projects } from '@/lib/portfolio'
+import { experience, profile, selected, skills } from '@/lib/portfolio'
 export const metadata = { alternates: { canonical: '/' } }
 export default function Home() {
   return <main id="main-content">
-    <section className="hero wrap"><div className="hero-topline"><p className="eyebrow"><span className="status-dot" /> SENIOR FULL-STACK SOFTWARE ENGINEER</p><span className="location">BASED IN GHANA · WORKING ACROSS BORDERS</span></div><div className="hero-grid"><h1>Complex problems.<br />Useful <span className="serif accent">software.</span></h1><div className="hero-intro"><p>I’m Bright. I turn business problems into products people can use, from the interface to the systems behind it.</p><p className="muted">7+ years across enterprise software, web platforms, and the everyday realities of running a business.</p><CVLink /></div></div><div className="hero-bottom"><a href="#selected-work" className="scroll-link">Explore selected work <ArrowDownRight size={20} aria-hidden="true" /></a><p>Product thinking. Technical depth. End-to-end delivery.</p></div></section>
-    <section id="selected-work" className="work-section wrap"><div className="section-heading"><p className="eyebrow">01 / SELECTED WORK</p><p>Built for a purpose.<br /><span className="muted">From local discovery to business operations.</span></p></div>{projects.slice(0, 3).map((project, index) => <ProjectRow key={project.slug} project={project} index={index} />)}<div className="section-end"><Link href="/projects" className="text-link">More work & open source <ArrowUpRight size={18} aria-hidden="true" /></Link></div></section>
-    <section className="about-strip"><div className="wrap about-grid"><div><p className="eyebrow">02 / HOW I WORK</p><h2>From the interface<br /><span className="serif">to the operation.</span></h2></div><div><p className="large-copy">Good software starts with understanding the work it needs to do.</p><p className="muted">My background spans software engineering and business operations. I bring both to decisions about workflows, data, permissions, and delivery, then follow the implementation through to production.</p><div className="stats"><div><strong>7+</strong><span>Years of experience</span></div><div><strong>28+</strong><span>Production applications</span></div></div><Link href="/about" className="text-link">More about my approach <ArrowUpRight size={18} aria-hidden="true" /></Link></div></div></section>
-    <ContactBand />
+    <section className="intro">
+      <h1>Bright Yanchirah</h1>
+      <p className="meta">Full-stack software engineer · {profile.location}</p>
+      <p>I build APIs, backend services, and the web apps that sit on top of them. Most of my work is business software: inventory and POS, payments, tax calculation, directories, and internal tools. I mostly use TypeScript, Node.js, Laravel, and PostgreSQL.</p>
+      <p>I’ve been doing this for 7+ years. For five of them I also managed operations at a retail business, which taught me a lot about what the people using business software actually need.</p>
+      <p>I’m currently looking for full-stack or backend roles, remote or hybrid.</p>
+      <p className="links"><a href={'mailto:' + profile.email}>{profile.email}</a> · <a href={profile.github}>GitHub</a> · <a href={profile.linkedin}>LinkedIn</a> · <Link href="/cv">CV</Link> (<a href={profile.cv} download>PDF</a>)</p>
+    </section>
+
+    <section id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      {experience.map(job => <article className="entry" key={job.company}>
+        <p className="when">{job.period}</p>
+        <div><h3>{job.company} <span className="muted">— {job.role}</span></h3><ul>{job.points.map(point => <li key={point}>{point}</li>)}</ul></div>
+      </article>)}
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected projects</h2>
+      {selected.map(project => <article className="entry" key={project.name}>
+        <p className="when">{project.stack}</p>
+        <div><h3>{project.page ? <Link href={project.page}>{project.name}</Link> : project.url ? <a href={project.url}>{project.name}</a> : project.name}</h3><p>{project.text}</p>{project.url && <p className="small"><a href={project.url}>{project.url.replace(/^https:\/\//, '').replace(/\/$/, '')}</a></p>}</div>
+      </article>)}
+      <p className="more"><Link href="/projects">All projects →</Link></p>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <dl className="skills">{skills.map(group => <div key={group.label}><dt>{group.label}</dt><dd>{group.items}</dd></div>)}</dl>
+    </section>
+
+    <section id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Education</h2>
+      <article className="entry"><p className="when">2013 – 2017</p><div><h3>BSc Mathematics <span className="muted">— University of Energy and Natural Resources</span></h3></div></article>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <p>Email is best: <a href={'mailto:' + profile.email}>{profile.email}</a>. I’m on GMT and usually reply within a day.</p>
+    </section>
   </main>
 }
