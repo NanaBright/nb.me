@@ -55,7 +55,7 @@
     "slug": "mhub",
     "name": "M-HUB Technology",
     "category": "Websites",
-    "descriptor": "Corporate landing page",
+    "descriptor": "Company landing page",
     "stack": "Website development",
     "status": "Live website",
     "bullets": [
@@ -206,7 +206,7 @@
     "slug": "graceland",
     "name": "Graceland",
     "category": "Websites",
-    "descriptor": "Construction Company Corporate Website",
+    "descriptor": "Website for a construction company",
     "stack": "Next.js 15, React 19, Shadcn/ui, Tailwind CSS",
     "status": "Complete and deployed.",
     "bullets": [

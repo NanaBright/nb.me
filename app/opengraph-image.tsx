@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og'
-export const alt = 'Bright Yanchirah — Senior Full-Stack Software Engineer'
+export const alt = 'Bright Yanchirah — Full-Stack Software Engineer'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 export default function Image() {
-  return new ImageResponse(<div style={{ background: '#111613', color: '#f0f0e7', width: '100%', height: '100%', padding: '66px', display: 'flex', flexDirection: 'column', justifyContent: 'space-between' }}><div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 24 }}><span>Bright Yanchirah.</span><span style={{ color: '#c3e99b' }}>7+ years of experience</span></div><div style={{ display: 'flex', flexDirection: 'column', fontSize: 82, lineHeight: 1.07, letterSpacing: '-4px' }}><span>Complex problems.</span><span style={{ color: '#c3e99b' }}>Useful software.</span></div><div style={{ display: 'flex', borderTop: '1px solid #364036', paddingTop: 25, fontSize: 23 }}>Senior Full-Stack Software Engineer · Ghana</div></div>, { ...size })
+  return new ImageResponse(<div style={{ background: '#ffffff', color: '#111111', width: '100%', height: '100%', padding: '80px', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}><div style={{ fontSize: 72, fontWeight: 700, letterSpacing: '-2px' }}>Bright Yanchirah</div><div style={{ fontSize: 34, color: '#555555', marginTop: 18 }}>Full-stack software engineer · Accra, Ghana</div><div style={{ fontSize: 26, color: '#555555', marginTop: 48, fontFamily: 'monospace' }}>TypeScript · Node.js · Laravel · PostgreSQL · Docker</div></div>, { ...size })
 }

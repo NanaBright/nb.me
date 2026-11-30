@@ -1,6 +1,6 @@
 # Bright Yanchirah — portfolio
 
-A Next.js portfolio for Bright Yanchirah, Senior Full-Stack Software Engineer.
+A Next.js portfolio for Bright Yanchirah, full-stack software engineer. Deliberately plain: one column, text first, no photos.
 
 ## Run locally
 
@@ -20,8 +20,9 @@ npm run build
 
 ## Content
 
-- `lib/portfolio.ts`: public profile, project descriptions, case-study content, and expertise.
-- `app/`: home, work, individual project pages, about, expertise, and contact.
+- `lib/portfolio.ts`: profile, experience, selected projects, skills, and project write-ups.
+- `lib/project-catalogue.json`: the full project list shown on `/projects`.
+- `app/`: home (intro, experience, projects, skills, contact), `/projects`, `/projects/[slug]`, and `/cv`.
 - `public/projects/`: screenshots of the public Slatetrends and M-HUB homepages, captured on 20 October 2026.
 - `cv/cv-content.json`: editable CV content; see `cv/README.md` for generation and provenance.
 - `app/opengraph-image.tsx`: social sharing image.
@@ -29,9 +30,9 @@ npm run build
 
 The portfolio contains selected public work. Kwarleyz's specific systems and company website attribution are intentionally absent. The CV contains only a brief description of software development and IT operations.
 
-CV downloads use `/Bright_Yanchirah_Senior_Full_Stack_Engineer_CV.pdf`. The older PDF path remains available with the updated content, and the legacy HTML CV directs visitors to the current PDF.
+The CV is `public/Bright_Yanchirah_Software_Engineer_CV.pdf`, shown on `/cv` with view and download buttons. To update it, replace that file. Old CV paths, `/resume`, `/about`, `/skills`, and `/contact` redirect (see `next.config.ts`).
 
-No external font or third-party service is required to build the portfolio. Contact uses email links and a clipboard control; there is no simulated form submission.
+No external font or third-party service is required to build the portfolio. Contact uses email links; there is no contact form.
 
 ## Hosting
 
