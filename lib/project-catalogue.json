@@ -3,9 +3,9 @@
     "slug": "slatetrends",
     "name": "Slatetrends",
     "category": "Web platforms",
-    "descriptor": "Ghana Business Directory",
+    "descriptor": "Business directory for Ghana",
     "stack": "Next.js 15, React 19, PostgreSQL, Prisma, Leaflet, TypeScript, JWT, Cloudinary",
-    "status": "Active development, core search and listings live.",
+    "status": "Live, in active development.",
     "bullets": [
       "Mobile-first directory for discovering and contacting local businesses.",
       "Verified listings, direct call/directions, vendor dashboard, location services.",
@@ -40,11 +40,11 @@
     "slug": "flowstock-pro",
     "name": "FlowStock Pro",
     "category": "Business software",
-    "descriptor": "Comprehensive Inventory & POS System with Desktop App",
-    "stack": "Laravel 11, PHP 8.2, Electron 28, Tailwind CSS, MySQL, Docker, Git",
-    "status": "Production ready - cross-platform desktop, web, and PWA support. Implemented CI/CD pipelines with GitHub Actions and Docker to automate builds, tests, and deployments across desktop, web, and PWA environments",
+    "descriptor": "Point of sale, stock, and tax for small shops",
+    "stack": "Laravel 11, PHP 8.2, Electron, SQLite, MySQL",
+    "status": "Desktop and web editions built, preparing for release.",
     "bullets": [
-      "Full-featured ERP for retail, supermarkets, and meat shops with offline desktop capability. Designed and implemented RESTful APIs secured with JWT for POS operations, barcode scanning, multi-branch support, mobile money payments, GRA tax compliance, and thermal receipt generation"
+      "Point of sale, stock, and tax for small shops, with an offline desktop edition, barcode scanning, Mobile Money, GRA tax calculations, and thermal receipts."
     ],
     "url": null,
     "aliases": [],
@@ -55,9 +55,9 @@
     "slug": "mhub",
     "name": "M-HUB Technology",
     "category": "Websites",
-    "descriptor": "Company landing page",
-    "stack": "Website development",
-    "status": "Live website",
+    "descriptor": "Company website",
+    "stack": "Next.js, TypeScript, Tailwind CSS",
+    "status": "Live.",
     "bullets": [
       "Created the company landing page introducing technology services and education programmes, with routes to service information, the academy, and contact options."
     ],
@@ -77,9 +77,9 @@
     "slug": "flowstock-v2",
     "name": "FlowStock V2",
     "category": "Business software",
-    "descriptor": "Modern Web-Based Inventory & POS for SMBs",
+    "descriptor": "Web-based inventory and point of sale, rebuilt in Next.js",
     "stack": "Next.js 15, TypeScript, SQLite, Shadcn/ui, Tailwind CSS, Vercel deployment, Git",
-    "status": "Customer ready with 15+ pages complete. Configured CI/CD workflows using GitHub Actions for automated testing and deployment to Vercel. Added unit and integration tests with Jest and React Testing Library to validate real-time dashboard and stock management features",
+    "status": "Working demo.",
     "bullets": [
       "Rebuilt using Next.js 15 and TypeScript with server-side rendering, responsive design, and a real-time dashboard powered by WebSockets.",
       "Dashboard analytics, POS, stock management, staff roles, comprehensive reporting."
@@ -93,14 +93,14 @@
     "slug": "flowstock",
     "name": "FlowStock",
     "category": "Business software",
-    "descriptor": "Laravel ERP & Inventory Management System",
-    "stack": "Laravel 11, PHP 8.2, MySQL, Livewire, Tailwind CSS",
-    "status": "Deployed and actively serving customers.",
+    "descriptor": "Inventory management for a retail business",
+    "stack": "Laravel 11, PHP 8.2, MySQL",
+    "status": "First version, built for Yanestee Ventures.",
     "bullets": [
       "Serving active businesses with real-time inventory tracking and sales management.",
       "POS system, mobile money integration, multi-location support, audit trails, low stock alerts."
     ],
-    "url": "https://flowstock.lippty.com",
+    "url": null,
     "aliases": [
       "FlowStock - Inventory Management"
     ],
@@ -125,9 +125,9 @@
     "slug": "taxflow",
     "name": "TaxFlow Ghana",
     "category": "APIs & finance",
-    "descriptor": "Automated Tax Computation Platform",
-    "stack": "Next.js 15, Express.js, PostgreSQL, JWT",
-    "status": "MVP complete, market-ready.",
+    "descriptor": "API and dashboard for Ghanaian business taxes",
+    "stack": "Express.js, Next.js 15, SQLite, JWT",
+    "status": "Working MVP.",
     "bullets": [
       "REST API and dashboard for computing Ghanaian business taxes (VAT, PAYE, NHIL, GETFund).",
       "SMEs and accounting firms requiring tax compliance automation."
@@ -158,9 +158,9 @@
     "slug": "sankofa",
     "name": "Sankofa Finance System",
     "category": "APIs & finance",
-    "descriptor": "Offline School Finance Management Platform",
+    "descriptor": "Offline finance system for schools",
     "stack": "Next.js 14, Express.js, PostgreSQL, Docker",
-    "status": "Core features complete, preparing for deployment.",
+    "status": "Core features complete.",
     "bullets": [
       "Finance management system for Ghanaian schools with receipt generation and reporting.",
       "Transaction tracking, student records, PDF receipts, offline-capable reports."
@@ -174,7 +174,7 @@
     "slug": "lippty",
     "name": "Lippty.com",
     "category": "Commerce",
-    "descriptor": "Multi-Vendor Beauty Products Marketplace",
+    "descriptor": "Multi-vendor marketplace for beauty products",
     "stack": "Laravel 12, Vue.js 3, Tailwind CSS, Stripe/PayPal",
     "status": "Backend complete, preparing for launch.",
     "bullets": [
@@ -190,14 +190,14 @@
     "slug": "1957autozone",
     "name": "1957autozone.com",
     "category": "Commerce",
-    "descriptor": "Automotive Parts E-Commerce Platform",
+    "descriptor": "Online shop for car parts",
     "stack": "Laravel, Vue.js, Tailwind CSS",
-    "status": "Completed and launched.",
+    "status": "Completed and launched, currently offline.",
     "bullets": [
       "Successfully launched and serving automotive industry.",
       "Product catalog, inventory management, customer portal, order processing."
     ],
-    "url": "https://1957autozone.com",
+    "url": null,
     "aliases": [],
     "websiteFeatures": [],
     "featured": false
@@ -222,9 +222,9 @@
     "slug": "driveprofit",
     "name": "DriveProfit",
     "category": "Mobile",
-    "descriptor": "Driver Analytics & Profit Tracking App",
+    "descriptor": "Profit tracker for ride-hailing drivers",
     "stack": "React Native, Expo, TypeScript, AsyncStorage",
-    "status": "Complete APK, prepared for Play Store launch.",
+    "status": "Android build complete, not yet on the Play Store.",
     "bullets": [
       "Ghana-based ride-hailing and taxi drivers (Uber, Bolt).",
       "Daily earnings tracking, fuel cost management, trip analytics, PDF export."
@@ -254,9 +254,9 @@
     "slug": "revu",
     "name": "Revu File Manager",
     "category": "Mobile",
-    "descriptor": "Cross-Platform File Manager with Privacy Vault",
+    "descriptor": "File manager with an encrypted vault",
     "stack": "React Native, Expo, TypeScript, SQLite",
-    "status": "Core screens complete, app store prep in progress.",
+    "status": "Core screens complete.",
     "bullets": [
       "Smart file organization with recovery and encrypted privacy features.",
       "Smart categories, duplicate finder, file recovery, encrypted privacy vault."
@@ -270,9 +270,9 @@
     "slug": "fare-estimator",
     "name": "Fare Estimator GH",
     "category": "Mobile",
-    "descriptor": "Multi-Modal Transport Fare Comparison App",
+    "descriptor": "Fare comparison for trotro, taxi, and ride-hailing",
     "stack": "React Native, Expo, TypeScript",
-    "status": "8 screens complete, payment integration in progress.",
+    "status": "In development.",
     "bullets": [
       "Compare fares across Ghanaian transport options (trotro, taxi, ride-hail).",
       "Company profiles, fare history, favorites, multi-modal comparison."
@@ -286,9 +286,9 @@
     "slug": "ghana-api-hub",
     "name": "Ghana API Hub",
     "category": "APIs & finance",
-    "descriptor": "Ghana-Specific API Gateway & Developer Playground",
+    "descriptor": "Gateway and playground for Ghana-specific APIs",
     "stack": "Next.js 14, Flask, Redis, JWT",
-    "status": "6 operational APIs with interactive playground and code examples.",
+    "status": "Six APIs with an interactive playground.",
     "bullets": [
       "Centralized API platform for essential Ghanaian services.",
       "Fuel prices, mobile money validation, GPS coordinates, exchange rates, weather data."
@@ -302,9 +302,9 @@
     "slug": "microservices",
     "name": "Microservices Platform",
     "category": "APIs & finance",
-    "descriptor": "Revenue-Focused API Platform for Ghanaian Businesses",
+    "descriptor": "API platform for Ghanaian businesses",
     "stack": "Node.js, TypeScript, MongoDB, Redis, Docker",
-    "status": "Architecture complete, deployment ready.",
+    "status": "Architecture complete, not deployed.",
     "bullets": [
       "10 microservices including no-code builders and payment integration.",
       "Paystack integration, WhatsApp webhooks, API documentation, no-code tools."
@@ -318,9 +318,9 @@
     "slug": "tryst",
     "name": "TRYST",
     "category": "Web platforms",
-    "descriptor": "Event Planning & Management Platform",
+    "descriptor": "Event planning with live polls",
     "stack": "Next.js 14, TypeScript, MongoDB, NextAuth.js, Framer Motion",
-    "status": "Production ready.",
+    "status": "Working demo.",
     "bullets": [
       "Event management, ticket booking, standalone polling, real-time voting, admin dashboard.",
       "Standalone polling system for enhanced audience engagement."
@@ -351,9 +351,9 @@
     "slug": "privyvpn",
     "name": "PrivyVPN",
     "category": "Systems & desktop",
-    "descriptor": "Personal VPN with SOCKS5 Proxy & TLS Encryption",
+    "descriptor": "Personal SOCKS5 proxy with TLS encryption",
     "stack": "Rust (Tokio), Python, SOCKS5, TLS 1.3",
-    "status": "15/15 integration tests passing, production ready.",
+    "status": "Built for personal use.",
     "bullets": [
       "High-performance privacy-focused VPN built in Rust with Python management CLI.",
       "8 server locations, TLS 1.3 encryption, web dashboard, cross-platform support."
@@ -367,9 +367,9 @@
     "slug": "chekbuk",
     "name": "Chekbuk",
     "category": "Blockchain",
-    "descriptor": "Dynamic Risk Mitigation Platform",
-    "stack": "React, Web3, Smart Contracts",
-    "status": "Live - contributed frontend development at Afria Technologies.",
+    "descriptor": "Escrow platform",
+    "stack": "TypeScript, Vue",
+    "status": "Live. Contributed frontend work at Afria Technologies.",
     "bullets": [
       "Smart contract-based escrow for real estate, M&A, precious metals, and e-commerce.",
       "Autonomous deposits, multi-sector support, risk mitigation via smart contracts."
@@ -383,9 +383,9 @@
     "slug": "eldo",
     "name": "Eldo",
     "category": "Blockchain",
-    "descriptor": "Decentralized Ethereum Transaction Platform",
+    "descriptor": "Ethereum transfers with messages attached",
     "stack": "Solidity, Hardhat, Ethers.js, React.js, MetaMask",
-    "status": "Deployed on Ethereum testnet.",
+    "status": "Built on a test network.",
     "bullets": [
       "User-friendly dApp for Ethereum transactions with metadata and messaging.",
       "Send/receive ETH with messages, wallet integration, transaction history."
@@ -416,42 +416,41 @@
     "slug": "ludwig",
     "name": "Ludwig Framework",
     "category": "Developer tools",
-    "descriptor": "Multi-Platform Development Framework",
-    "stack": "Python 3.8+, CLI tools, built-in ORM and authentication",
-    "status": "v0.1.0 released.",
+    "descriptor": "Python framework for web, IoT, and AI",
+    "stack": "Python, SQLite, Raspberry Pi",
+    "status": "v0.1.0 released, 2.0 in progress.",
     "bullets": [
-      "Unified framework for web, desktop, and IoT with zero external dependencies.",
-      "Full-stack web apps, cross-platform desktop software, IoT firmware templates."
+      "Small Python framework for web APIs, IoT projects, and AI assistants, with no core dependencies."
     ],
-    "url": "https://github.com/NanaBright/ludwig",
+    "url": "https://github.com/ludwig-framework/ludwig",
     "aliases": [
       "Ludwig ⚙️"
     ],
-    "websiteFeatures": [
-      "Native Web Framework",
-      "Cross-platform GUI",
-      "IoT Templates",
-      "Zero Dependencies",
-      "Artisan CLI"
+    "websiteFeatures": [],
+    "featured": false
+  },
+  {
+    "slug": "conductor",
+    "name": "Conductor",
+    "category": "Developer tools",
+    "descriptor": "Python library for AI agents",
+    "stack": "Python",
+    "status": "Open source, in development.",
+    "bullets": [
+      "Tools, memory, and multi-step workflows across model providers."
     ],
-    "featured": false,
-    "websiteDescription": "A complete modern development platform for Web, Desktop, and Embedded systems. Combines Python-inspired syntax with Laravel power, enabling full-stack web apps, cross-platform desktop software, and IoT firmware - all with unified CLI and zero dependencies.",
-    "websiteStack": [
-      "Python",
-      "Laravel",
-      "Arduino",
-      "CLI",
-      "Web Framework",
-      "IoT"
-    ]
+    "url": "https://github.com/ludwig-framework/conductor",
+    "aliases": [],
+    "websiteFeatures": [],
+    "featured": false
   },
   {
     "slug": "ludwig-dashboard",
     "name": "Ludwig Dashboard",
     "category": "Web platforms",
-    "descriptor": "Business Intelligence Dashboard",
+    "descriptor": "Demo dashboard built with Ludwig",
     "stack": "Python (Ludwig Framework), Chart.js, Tailwind CSS",
-    "status": "95% complete.",
+    "status": "In development.",
     "bullets": [
       "Real-time BI dashboard demonstrating Ludwig Framework capabilities.",
       "4 pages, live charts, responsive design, data visualization."
@@ -465,14 +464,13 @@
     "slug": "laravel-auth",
     "name": "Laravel Authentication Starter Kits",
     "category": "Developer tools",
-    "descriptor": "Production-Ready Authentication Solutions",
-    "stack": "Laravel 11, React, Vue, Tailwind CSS, Sanctum",
-    "status": "Open source, actively maintained.",
+    "descriptor": "Sign-in starter projects for Laravel",
+    "stack": "Laravel 11, Vue, Sanctum",
+    "status": "Open source.",
     "bullets": [
-      "Complete authentication starter kits with multiple frontend flavors.",
-      "React, Vue, Blade, and API-only modes; JWT, Sanctum, role templates."
+      "Standalone Laravel projects for phone, email, one-time code, social, and two-factor sign-in."
     ],
-    "url": null,
+    "url": "https://github.com/NanaBright/laravel-auth-starter-kits",
     "aliases": [],
     "websiteFeatures": [],
     "featured": false
@@ -481,9 +479,9 @@
     "slug": "weatherwave",
     "name": "WeatherWave",
     "category": "Web platforms",
-    "descriptor": "AI-Enhanced Weather Application",
+    "descriptor": "Weather app with health and activity advice",
     "stack": "Next.js 16, React 19, TypeScript, OpenWeatherMap API",
-    "status": "Live and deployment ready.",
+    "status": "Live.",
     "bullets": [
       "Weather forecasting with health recommendations, offline PWA, and music integration.",
       "AI insights, offline support android widget PWA, dynamic UI."
@@ -509,14 +507,14 @@
     "slug": "pymap",
     "name": "PyMap",
     "category": "Web platforms",
-    "descriptor": "Ghana Campaign Route Visualization",
+    "descriptor": "Map of campaign routes across Ghana’s 16 regions",
     "stack": "Python, Leaflet.js, Tailwind CSS",
-    "status": "Complete and live on GitHub Pages.",
+    "status": "Live on GitHub Pages.",
     "bullets": [
       "Interactive mapping of campaign routes across all 16 Ghana regions.",
       "Region-by-region routes, interactive Leaflet maps, GitHub Pages hosting."
     ],
-    "url": null,
+    "url": "https://nanabright.github.io/pymap/",
     "aliases": [],
     "websiteFeatures": [],
     "featured": false
@@ -525,9 +523,9 @@
     "slug": "games",
     "name": "Game Collection",
     "category": "Web platforms",
-    "descriptor": "Classic Board Games with AI Opponents",
+    "descriptor": "Classic games for the browser",
     "stack": "Next.js, React, TypeScript, Tailwind CSS",
-    "status": "10 games complete, polish in progress.",
+    "status": "In development.",
     "bullets": [
       "Web-based collection of 10 classic games with AI opponents.",
       "Tic Tac Toe, Connect Four, Sudoku, Snake, 2048, Memory Match and more."
@@ -541,9 +539,9 @@
     "slug": "linkshort",
     "name": "LinkShort",
     "category": "Web platforms",
-    "descriptor": "URL Shortener with Analytics",
+    "descriptor": "Link shortener with click analytics",
     "stack": "Next.js 13, Prisma, SQLite, Chart.js",
-    "status": "Core features complete, deployment in progress.",
+    "status": "Core features complete.",
     "bullets": [
       "GitHub OAuth, click analytics, QR code generation, dashboard."
     ],
@@ -576,9 +574,9 @@
     "slug": "contact-crud",
     "name": "Contact Management CRUD",
     "category": "Systems & desktop",
-    "descriptor": "Desktop Application",
+    "descriptor": "Desktop contact manager",
     "stack": "C#, WinForms, .NET, SQL Database, DLL Architecture",
-    "status": "Complete",
+    "status": "Complete.",
     "bullets": [
       "A C# WinForms application for managing contact information with full CRUD operations. Features clean separation between UI and database operations through .dll library architecture."
     ],
@@ -596,9 +594,9 @@
     "slug": "contact-service",
     "name": "Contact Service Library",
     "category": "Systems & desktop",
-    "descriptor": "Backend Service",
+    "descriptor": "Service library for the contact manager",
     "stack": "C#, Class Library, .NET, Service Architecture",
-    "status": "Complete",
+    "status": "Complete.",
     "bullets": [
       "A complementary C# class library providing backend service for contact management. Handles CRUD operations and database communication, demonstrating service-oriented architecture."
     ],
