@@ -4,6 +4,8 @@ const nextConfig: NextConfig = {
   // These pages were merged into the homepage; keep old links working.
   async redirects() {
     return [
+      // The old Vercel address now points at the real domain.
+      { source: "/:path*", has: [{ type: "host", value: "nb-me.vercel.app" }], destination: "https://www.brightyanchirah.dev/:path*", permanent: true },
       { source: "/about", destination: "/#experience", permanent: true },
       { source: "/skills", destination: "/#skills", permanent: true },
       { source: "/contact", destination: "/#contact", permanent: true },

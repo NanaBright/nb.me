@@ -1,47 +1,84 @@
+import Image from 'next/image'
 import Link from 'next/link'
-import { experience, profile, selected, skills } from '@/lib/portfolio'
+import { DecisionList, host, Section } from '@/components/portfolio'
+import { Sequence } from '@/components/sequence'
+import { experience, featured, more, profile, projects, skills } from '@/lib/portfolio'
+
 export const metadata = { alternates: { canonical: '/' } }
+
+// Decisions shown on the homepage, picked from the project write-ups.
+const picks = [['slatetrends', 0], ['flowstock', 0], ['flowstock', 1], ['ludwig', 1]] as const
+const decisions = picks.flatMap(([slug, index]) => {
+  const project = projects.find(p => p.slug === slug)
+  const decision = project?.decisions?.[index]
+  return project && decision ? [{ ...decision, from: { name: project.name, slug } }] : []
+})
+const flow = projects.find(p => p.slug === 'flowstock')?.flow
+
 export default function Home() {
   return <main id="main-content">
-    <section className="intro">
-      <h1>Bright Yanchirah</h1>
-      <p className="meta">Full-stack software engineer · {profile.location}</p>
-      <p>I build APIs, backend services, and the web apps that sit on top of them. Most of my work is business software: inventory and POS, payments, tax calculation, directories, and internal tools. I mostly use TypeScript, Node.js, Laravel, and PostgreSQL.</p>
-      <p>I’ve been doing this for 7+ years. For five of them I also managed operations at a retail business, which taught me a lot about what the people using business software actually need.</p>
-      <p>I’m currently looking for full-stack or backend roles, remote or hybrid.</p>
-      <p className="links"><a href={'mailto:' + profile.email}>{profile.email}</a> · <a href={profile.github}>GitHub</a> · <a href={profile.linkedin}>LinkedIn</a> · <Link href="/cv">CV</Link> (<a href={profile.cv} download>PDF</a>)</p>
+    <section className="hero">
+      <h1>I build the systems behind the counter.</h1>
+      <p className="lead">Stock, tills, payments, tax, and search. I’m Bright Yanchirah, a full-stack software engineer in Accra with 7+ years in TypeScript, Node.js, Laravel, and PostgreSQL. For five of those years I also ran operations at a retail business, so I’ve been the person using the software as well as the one writing it.</p>
+      <p>I’m looking for full-stack and backend roles, remote or hybrid.</p>
+      <p className="actions"><a className="btn" href={'mailto:' + profile.email}>Email me</a><Link className="btn secondary" href="/cv">Read my CV</Link><a href={profile.linkedin}>LinkedIn</a><a href={profile.github}>GitHub</a></p>
     </section>
 
-    <section id="experience" aria-labelledby="experience-title">
-      <h2 id="experience-title">Experience</h2>
-      {experience.map(job => <article className="entry" key={job.company}>
-        <p className="when">{job.period}</p>
-        <div><h3>{job.company} <span className="muted">— {job.role}</span></h3><ul>{job.points.map(point => <li key={point}>{point}</li>)}</ul></div>
+    {flow && <section className="feature" aria-labelledby="flow-title">
+      <div className="feature-head">
+        <h2 id="flow-title">{flow.title}</h2>
+        <p>{flow.intro} This is how I solved it in <Link href="/projects/flowstock">FlowStock Pro</Link>.</p>
+      </div>
+      <Sequence flow={flow} />
+    </section>}
+
+    <Section id="projects" title="Projects">
+      {featured.map(project => <article className="work" key={project.slug}>
+        <div>
+          <h3><Link href={'/projects/' + project.slug}>{project.name}</Link></h3>
+          <p>{project.summary}</p>
+          <p className="mono">{project.stack.slice(0, 4).join(', ')}</p>
+          <p className="mono">{project.status}</p>
+        </div>
+        {project.image && <Image src={project.image} alt={project.imageAlt ?? ''} width={1440} height={900} sizes="(max-width: 760px) 100vw, 300px" />}
       </article>)}
-    </section>
+      <div className="more-list">
+        {more.map(item => <article key={item.name}>
+          <h3>{item.url ? <a href={item.url}>{item.name}</a> : item.name}</h3>
+          <p>{item.text}</p>
+          <p className="mono">{item.stack}</p>
+        </article>)}
+      </div>
+      <p><Link href="/projects">See all projects</Link></p>
+    </Section>
 
-    <section id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Selected projects</h2>
-      {selected.map(project => <article className="entry" key={project.name}>
-        <p className="when">{project.stack}</p>
-        <div><h3>{project.page ? <Link href={project.page}>{project.name}</Link> : project.url ? <a href={project.url}>{project.name}</a> : project.name}</h3><p>{project.text}</p>{project.url && <p className="small"><a href={project.url}>{project.url.replace(/^https:\/\//, '').replace(/\/$/, '')}</a></p>}</div>
+    <Section id="decisions" title="Decisions">
+      <p className="section-intro">Choices I made in my own products, and what each one cost.</p>
+      <DecisionList items={decisions} />
+    </Section>
+
+    <Section id="experience" title="Experience">
+      {experience.map(job => <article className="job" key={job.company}>
+        <h3>{job.company}</h3>
+        <p className="job-role">{job.role}</p>
+        <p className="mono">{job.period}, {job.location}</p>
+        <ul>{job.points.map(point => <li key={point}>{point}</li>)}</ul>
       </article>)}
-      <p className="more"><Link href="/projects">All projects →</Link></p>
-    </section>
+    </Section>
 
-    <section id="skills" aria-labelledby="skills-title">
-      <h2 id="skills-title">Skills</h2>
+    <Section id="skills" title="Skills">
       <dl className="skills">{skills.map(group => <div key={group.label}><dt>{group.label}</dt><dd>{group.items}</dd></div>)}</dl>
-    </section>
+    </Section>
 
-    <section id="education" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <article className="entry"><p className="when">2013 – 2017</p><div><h3>BSc Mathematics <span className="muted">— University of Energy and Natural Resources</span></h3></div></article>
-    </section>
+    <Section id="education" title="Education">
+      <h3>BSc Mathematics</h3>
+      <p>University of Energy and Natural Resources, Ghana</p>
+      <p className="mono">2013 – 2017</p>
+    </Section>
 
-    <section id="contact" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <p>Email is best: <a href={'mailto:' + profile.email}>{profile.email}</a>. I’m on GMT and usually reply within a day.</p>
-    </section>
+    <Section id="contact" title="Contact">
+      <p className="contact-mail"><a href={'mailto:' + profile.email}>{profile.email}</a></p>
+      <p>I’m on GMT and usually reply within a day. You can also find me on <a href={profile.linkedin}>{host(profile.linkedin).split('/')[0].replace('www.', '')}</a>.</p>
+    </Section>
   </main>
 }
