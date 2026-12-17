@@ -20,7 +20,7 @@ export default function Home() {
     <section className="hero">
       <h1>I build the systems behind the counter.</h1>
       <p className="lead">Stock, tills, payments, tax, and search. I’m Bright Yanchirah, a full-stack software engineer in Accra with 7+ years in TypeScript, Node.js, Laravel, and PostgreSQL. For five of those years I also ran operations at a retail business, so I’ve been the person using the software as well as the one writing it.</p>
-      <p>I’m looking for full-stack and backend roles, remote or hybrid.</p>
+      <p>Open to conversations about full-stack and backend roles, remote or hybrid.</p>
       <p className="actions"><a className="btn" href={'mailto:' + profile.email}>Email me</a><Link className="btn secondary" href="/cv">Read my CV</Link><a href={profile.linkedin}>LinkedIn</a><a href={profile.github}>GitHub</a></p>
     </section>
 

@@ -154,9 +154,9 @@ export const experience: Role[] = [
   {
     company: 'Kwarleyz Group', role: 'Full-Stack Developer & IT Operations', period: '2025 – now', location: 'Accra',
     points: [
-      'Sole developer of a cross-platform mobile app, built with Flutter.',
-      'Main developer of the API behind the group’s internal admin platform.',
-      'Built most of an operations dashboard in TypeScript.',
+      'Sole developer of a cross-platform Flutter app, with push notifications, separate staging and production builds, and automated tests.',
+      'Main developer of the API behind the group’s internal admin platform (Express, Prisma, PostgreSQL), covering roles, notifications, and activity logs.',
+      'Built most of an operations dashboard with Next.js, TypeScript, and PostgreSQL.',
       'Build GraphQL and REST APIs with NestJS, used across several business units.',
       'Run deployments and infrastructure with Docker and CI/CD.',
       'Integrated Stripe payments with role-based access and audit logging.',
