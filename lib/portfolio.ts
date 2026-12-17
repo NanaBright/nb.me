@@ -154,7 +154,10 @@ export const experience: Role[] = [
   {
     company: 'Kwarleyz Group', role: 'Full-Stack Developer & IT Operations', period: '2025 – now', location: 'Accra',
     points: [
-      'Build internal applications and GraphQL/REST APIs (NestJS, React, TypeScript) used across several business units.',
+      'Sole developer of a cross-platform mobile app, built with Flutter.',
+      'Main developer of the API behind the group’s internal admin platform.',
+      'Built most of an operations dashboard in TypeScript.',
+      'Build GraphQL and REST APIs with NestJS, used across several business units.',
       'Run deployments and infrastructure with Docker and CI/CD.',
       'Integrated Stripe payments with role-based access and audit logging.',
     ],
@@ -183,10 +186,10 @@ export const experience: Role[] = [
 ]
 
 export const skills = [
-  { label: 'Languages', items: 'TypeScript, JavaScript, PHP, Python, SQL, Rust, C#' },
+  { label: 'Languages', items: 'TypeScript, JavaScript, PHP, Python, Dart, SQL, Rust, C#' },
   { label: 'Backend', items: 'Node.js, NestJS, Express, Laravel, Flask, REST, GraphQL, WebSockets' },
   { label: 'Data', items: 'PostgreSQL, MySQL, MongoDB, Redis, SQLite, Prisma' },
-  { label: 'Frontend', items: 'React, Next.js, Vue, React Native / Expo' },
+  { label: 'Frontend', items: 'React, Next.js, Vue, Flutter, React Native / Expo' },
   { label: 'Infra', items: 'Docker, GitHub Actions, Linux, Nginx, AWS, DigitalOcean, Vercel' },
   { label: 'Integrations', items: 'Stripe, Paystack, Flutterwave, Mobile Money APIs, JWT, OAuth 2.0' },
 ]

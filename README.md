@@ -30,7 +30,7 @@ npm run build
 - `app/opengraph-image.tsx`: social sharing image.
 - `app/sitemap.ts` and `app/robots.ts`: crawl metadata.
 
-The portfolio contains selected public work. Kwarleyz's specific systems and company website attribution are intentionally absent. The CV contains only a brief description of software development and IT operations.
+The portfolio contains selected public work. Kwarleyz's specific systems and company website attribution are intentionally absent. The site and CV describe that role only in general terms: type of system, stack, and level of ownership.
 
 The CV is `public/Bright_Yanchirah_Software_Engineer_CV.pdf`, shown on `/cv` with view and download buttons. To update it, replace that file. Old CV paths, `/resume`, `/about`, `/skills`, and `/contact` redirect (see `next.config.ts`).
 
